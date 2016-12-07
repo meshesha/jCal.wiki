@@ -73,8 +73,8 @@ Options
  </tr>
  <tr>
   <td>buttons</td>
-  <td>option2</td>
-  <td><i>false</i> or <i>true</i></td>
+  <td>Basic or buttons.</td>
+  <td><i>false</i>-for basic or <i>true</i>-for buttons.</td>
   <td><i>false</i></td>
  </tr>
  <tr>
@@ -92,8 +92,8 @@ Options
  </tr>
  <tr>
   <td>monthToView</td>
-  <td>option2</td>
-  <td>value2</td>
+  <td>Which month to show first when page loaded.</td>
+  <td><i>false</i> - show the current month.<br>'[mm,yyyy]' format to show specific 'mm' month , when 'mm' is the month and 'yyyy' is the year.<br> for example:'[01,2017]' will display the January 2017.</td>
   <td><i>false</i></td>
  </tr>
 </table>
