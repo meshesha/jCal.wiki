@@ -35,6 +35,8 @@ In html body you nead to add div tag and javascript code
     <div class="jcal" id="my_calendar_greg_en"></div>
 you can choose any id name for the div tag.
 ##javascript
+Example:
+###
     <script type="text/javascript">
     $(window).load( function() {
         $('#my_calendar_greg_en').jcal({
