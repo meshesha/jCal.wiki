@@ -28,7 +28,22 @@ you can download from above jquery-ui site and save it in "js" folder and then a
 or you can add from CDN server like:
 ###
     <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
-##html
+##html body
+In html body you nead to add div tag and javascript code
+##div
 ###
-    <div class="jcal" id="calendar"></div>
+    <div class="jcal" id="my_calendar_greg_en"></div>
 you can choose any id name for the div tag.
+##javascript
+    <script type="text/javascript">
+    $(window).load( function() {
+        $('#my_calendar_greg_en').jcal({
+            cal:'gre',
+            lang: 'en',
+            url: 'events_greg_en.json',
+            dataType: 'json',
+            jQueryui: true,
+            timeFormat: '24h'
+        });
+    });
+    </script>
