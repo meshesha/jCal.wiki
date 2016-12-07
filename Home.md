@@ -48,3 +48,4 @@ Example:
         });
     });
     </script>
+for more option, go to <a href="https://github.com/meshesha/jCal/wiki/All-options">All options</a>.
