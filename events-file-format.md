@@ -16,6 +16,28 @@
             <url>event url link<url/>
         </event>
     </jcal>
+###more than one event
+###
+    <?xml version="1.0" encoding="UTF-8"?>
+    <jcal>
+        <event>
+            <id>1</id>
+            <name>event-1</name>
+            .
+            .
+            .
+        </event>
+        <event>
+            <id>2</id>
+            <name>event-2</name>
+            .
+            .
+            .
+        </event>
+            .
+            .
+            .
+    </jcal>
 ##json format
 ###
     {
@@ -32,6 +54,28 @@
             "color":"event text color",
             "url":"event url link"
         }
+    ]}
+###more than one event
+###
+    {
+    "jcal": [
+        {
+            "id":"1",
+            "name":"event-1",
+            .
+            .
+            .
+        },
+        {
+            "id":"2",
+            "name":"event-2",
+            .
+            .
+            .
+        },
+            .
+            .
+            .
     ]}
 ##xml and json parametrs Description:
 _event index_ - number wish use to Identify each event [_1,2,3,_...].<br>
