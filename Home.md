@@ -30,5 +30,5 @@ or you can add from CDN server like:
     <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
 ##html
 ###
-  <div class="jcal" id="calendar"></div>
+    <div class="jcal" id="calendar"></div>
 you can choose any id name for the div tag.
