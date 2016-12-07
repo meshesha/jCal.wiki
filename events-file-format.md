@@ -129,7 +129,7 @@ you need specify phpPlatfrom:'joomla'.
         .
         .
     });
-In joomla module, you need to add function in _modYourModuleNameHelper_ class of helper.php file with the name: "**getCreateJson()**".
+In joomla module, you need to add function in _modYourModuleNameHelper_ class of helper.php file with the name: "**getCreateJsonAjax()**".
 ###
      defined( '_JEXEC' ) or die;
 
@@ -155,4 +155,4 @@ In joomla module, you need to add function in _modYourModuleNameHelper_ class of
         //yore code
         .
     }
-The returned data from helper.php file must be as above json formt.
+The returned data from getCreateJsonAjax() function must be as above json formt.
