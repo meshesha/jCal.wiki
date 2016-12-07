@@ -39,10 +39,12 @@
 _event index_ - number wish use to Identify each event [_1,2,3,_...].<br>
 _event name_ - the name of the event [_text_].<br>
 _event type_ - (optional)[_text_].<br>
-_event start date_ - the start date of the event.**must be in format**: **YYYY**-**mm**-**dd** where **YYYY**-year, **mm**-month, **dd**-day [_2016-11-30_].<br>
+_event start date_ - the start date of the event.**must be in format**: **YYYY**-**mm**-**dd** where **YYYY**-year,   
+                   **mm**-month, **dd**-day [_2016-11-30_].<br>
 _event end date_ - (optional) the end date of the event. **same format as start date**.<br>
-_event start time_ - (optional) the start time of the event. in 24 hour format, hh:mm where hh-hour, mm-minute [23:30].<br> 
-_event end time_ - (optional)
+_event start time_ - (optional) the start time of the event. in 24 hour format, **hh**:**mm **where hh-hour, mm-minute 
+                     [23:30].<br> 
+_event end time_ - (optional) the end time of the event.same format as the start time.<br>
 _event background color_ - (optional)
 _event text color_ - (optional) 
 _event url link_ - (optional)
