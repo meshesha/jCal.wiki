@@ -24,51 +24,52 @@ Options
       for Example:<br>
       'October 13, 2014 11:13:00'<br>
       'Wed Dec 07 2016 18:17:07 GMT+0200'<br>
-       or any other javascript date format</td>
-  <td>false or time format you wish</td>
-  <td>false</td>
+       or any other javascript date format.</td>
+  <td><i>false</i> or time format you wish</td>
+  <td><i>false</i></td>
  </tr>
  <tr>
   <td>dataType</td>
-  <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td>Type of data file</td>
+  <td>'xml','json','php'</td>
+  <td>'xml'</td>
  </tr>
  <tr>
   <td>url</td>
-  <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td>Path to events file</td>
+  <td>'path/to/myevents.json'</td>
+  <td>''</td>
  </tr>
  <tr>
   <td>phpPlatform</td>
-  <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td>if you wish to use joomla Platform only</td>
+  <td>'joomla' or ''(empty)</td>
+  <td>''</td>
  </tr>
  <tr>
   <td>moduleName</td>
-  <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td>joomla module name without 'mod_'.</td>
+  <td>module name.<br>for Example: if the jooma module name is: 'mod_mymodule' then<br>
+   the moduleName option will be: <b>moduleName: 'mymodule'</b></td>
+  <td>''</td>
  </tr>
  <tr>
   <td>eventNum</td>
-  <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td>the number of events showen in the calsendar in 'month' view mode.</td>
+  <td>'<i>number</i>'</td>
+  <td>'2'</td>
  </tr>
  <tr>
   <td>maxWidth</td>
-  <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td>Sets a maximum width of the calendar</td>
+  <td><i>false</i> or value in px, for Example: '800px'</td>
+  <td><i>false</i></td>
  </tr>
  <tr>
   <td>setWidth</td>
-  <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td>Sets the width of the calendar.</td>
+  <td><i>false</i> or value in px, for Example: '500px'</td>
+  <td><i>false</i></td>
  </tr>
  <tr>
   <td>buttons</td>
