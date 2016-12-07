@@ -22,7 +22,7 @@ Options
   <td>caldate</td>
   <td>if you wish to use other then local time , you can use this option to specify your time you want.<br>
       for Example:<br>
-      'October 13, 2014 11:13:00'<br>
+      'October 13, 2014 11:13:00',<br>
       'Wed Dec 07 2016 18:17:07 GMT+0200'<br>
        or any other javascript date format.</td>
   <td><i>false</i> or time format you wish</td>
@@ -74,14 +74,14 @@ Options
  <tr>
   <td>buttons</td>
   <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td><i>false</i> or <i>true</i></td>
+  <td><i>false</i></td>
  </tr>
  <tr>
   <td>jQueryui</td>
   <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td><i>false</i> or <i>true</i></td>
+  <td><i>false</i></td>
  </tr>
  <tr>
   <td>timeFormat</td>
@@ -93,6 +93,6 @@ Options
   <td>monthToView</td>
   <td>option2</td>
   <td>value2</td>
-  <td>note2</td>
+  <td><i>false</i></td>
  </tr>
 </table>
