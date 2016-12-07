@@ -129,17 +129,30 @@ you need specify phpPlatfrom:'joomla'.
         .
         .
     });
-In joomla module, you need to add function in class of helper.php file with the name: "**getCreateJson()**".
+In joomla module, you need to add function in _modYourModuleNameHelper_ class of helper.php file with the name: "**getCreateJson()**".
 ###
-     public static function getCreateJsonAjax(){
-         $input  = JFactory::getApplication()->input;
-         $data = $input->get('data');
-         $data_array = explode("AND",$data);
-         $month = $data_array[0];
-         $year = $data_array[0];
-         .
-         //yore code
-         .
-         return $your_data; //most be in json format.
-     }
+     defined( '_JEXEC' ) or die;
+
+    class modYourModuleNameHelper
+    {
+        .
+        .
+        //yore code
+        .
+        public static function getCreateJsonAjax(){
+            $input  = JFactory::getApplication()->input;
+            $data = $input->get('data');
+            $data_array = explode("AND",$data);
+            $month = $data_array[0];
+            $year = $data_array[0];
+            .
+            //yore code
+            .
+            return $your_data; //most be in json format.
+        }
+        .
+        .
+        //yore code
+        .
+    }
 The returned data from helper.php file must be as above json formt.
