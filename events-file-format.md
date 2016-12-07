@@ -78,7 +78,7 @@
             .
     ]}
 ##xml and json parametrs Description:
-_event index_ - number wish use to Identify each event [_1,2,3,_...].<br>
+_event index_ - number which use to Identify each event [_1,2,3,_...].<br>
 _event name_ - the name of the event [_text_].<br>
 _event type_ - (optional)[_text_].<br>
 _event start date_ - the start date of the event.**must be in format**: **YYYY**-**mm**-**dd** where **YYYY**-year,   
