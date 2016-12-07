@@ -1,1 +1,1 @@
-Welcome to the jCal wiki!
+Welcome to the jCal.js wiki!
