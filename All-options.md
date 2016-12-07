@@ -79,15 +79,16 @@ Options
  </tr>
  <tr>
   <td>jQueryui</td>
-  <td>option2</td>
-  <td><i>false</i> or <i>true</i></td>
+  <td>Basic view or JQuery-ui them view.</td>
+  <td><i>false</i>-for basic view or <i>true</i>-for JQuery-ui them view.</td>
   <td><i>false</i></td>
  </tr>
  <tr>
   <td>timeFormat</td>
-  <td>option2</td>
-  <td>value2</td>
-  <td>note2</td>
+  <td>the time format for events with start time and end time, in event detail view mode.
+</td>
+  <td>'24h'- for 24 hour time format.<br>'12h'- for 12 hour time format with 'AM' and 'PM' suffix.</td>
+  <td>'12h'</td>
  </tr>
  <tr>
   <td>monthToView</td>
