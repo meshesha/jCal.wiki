@@ -91,6 +91,29 @@ _event text color_ - (optional) text color of event ['blue' or '#0000ff'].<br>
 _event url link_ - (optional) in list view mode, when click on the event ,the link will be run ['http://my/link'].<br>
 
 ##using ajax and php
-
-
+This plugin use ajax technology and POST type connection.<br>
+when you choose to use php and provide url link to php file, the plugin send 'data' with two parametrs: month and year separated with the word 'AND'.
+###
+    $('#my_calendar_greg_en').jcal({
+        .
+        .
+        url: 'path/to/event.php',
+        dataType: 'php',
+        .
+        .
+        .
+    });
+###event.php
+###
+     if(isset($_POST["data"])){
+         $data = $_POST["data"];
+         $data_array = explode("AND",$data);
+         $mpnth = $data_array[0];
+         $year = $data_array[0];
+         .
+         //yore code
+         .
+         return $your_data; //most be in json format
+     }
+The returned data from php file must be as above json formt.
 ##using joomla Platform
