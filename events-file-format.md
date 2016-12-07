@@ -42,9 +42,10 @@ _event start date_ - the start date of the event.**must be in format**: **YYYY**
 _event end date_ - (optional) the end date of the event. **same format as start date**.<br>
 _event start time_ - (optional) the start time of the event. in 24 hour format, **hh**:**mm **where hh-hour, mm-minute [23:30].<br> 
 _event end time_ - (optional) the end time of the event.same format as the start time.<br>
-_event background color_ - (optional)
-_event text color_ - (optional) 
-_event url link_ - (optional)
+_event background color_ - (optional) background color of event ['red' or '#ff0000'].<br>
+_event text color_ - (optional) text color of event ['blue' or '#0000ff'].<br>
+_event url link_ - (optional) in list view mode, when click on the event ,the link will be run ['http://my/link'].<br>
+
 ##using ajax and php
 
 
