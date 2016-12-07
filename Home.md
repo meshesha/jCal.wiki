@@ -4,7 +4,7 @@ Welcome to the jCal.js wiki!
 In the HEAD of your HTML, include the necessary files:
 
 ##css
+><link rel="stylesheet" href="css/jcal.css">
+##js
 
-#js
-
-#html
+##html
