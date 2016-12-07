@@ -6,7 +6,7 @@ In the HEAD of your HTML, include the necessary files:
 ##css
     <link rel="stylesheet" href="css/jcal.css">
 if you wish to use jquery-ui theme, you need to add jquery-ui css file.
-you can download from jquery-ui [site](https://jqueryui.com) and save it in "css" folder and then add it by:
+you can download it from jquery-ui [site](https://jqueryui.com) and save it in "css" folder and then add it by:
 ###
     <link rel="stylesheet" href="css/jquery-ui.css">
 or you can add it by CDN server like:
@@ -14,18 +14,17 @@ or you can add it by CDN server like:
     <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
 ##js
     <script type="text/javascript" src="js/jcal.js"></script>
-allso you need to include jquery js file. you can download from jquery [site](https://jquery.com/) and save it in "js" folder and 
-add it:
+also you need to include jquery js file. you can download it from jquery [site](https://jquery.com/) and save it in "js" folder and add it:
 ###
     <script type="text/javascript" src="js/jquery.js"></script>
-or you can add from CDN server like:
+or you can add it from CDN server like:
 ###
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
-if you wish to use jquery-ui theme, you allso need to add jquery-ui js file.
-you can download from above jquery-ui site and save it in "js" folder and then add it by:
+if you wish to use jquery-ui theme, you also need to add jquery-ui js file.
+you can download it from above jquery-ui site and save it in "js" folder and then add it by:
 ###
     <script type="text/javascript" src="js/jquery-ui.js"></script>
-or you can add from CDN server like:
+or you can add it from CDN server like:
 ###
     <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
 ##html body
