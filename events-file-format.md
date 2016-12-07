@@ -108,12 +108,38 @@ when you choose to use php and provide url link to php file, the plugin send 'da
      if(isset($_POST["data"])){
          $data = $_POST["data"];
          $data_array = explode("AND",$data);
-         $mpnth = $data_array[0];
+         $month = $data_array[0];
          $year = $data_array[0];
          .
          //yore code
          .
-         return $your_data; //most be in json format
+         return $your_data; //most be in json format.
      }
 The returned data from php file must be as above json formt.
 ##using joomla Platform
+For using joomla platform , it is a same as using above php method , but you don't need to provide url.
+you need specify phpPlatfrom:'joomla'.
+###
+    $('#my_calendar_greg_en').jcal({
+        .
+        .
+        phpPlatform:'joomla',
+        dataType: 'php',
+        .
+        .
+        .
+    });
+In joomla module, you need to add function in class of helper.php file with the name: "**getCreateJson()**".
+###
+     public static function getCreateJsonAjax(){
+         $input  = JFactory::getApplication()->input;
+         $data = $input->get('data');
+         $data_array = explode("AND",$data);
+         $month = $data_array[0];
+         $year = $data_array[0];
+         .
+         //yore code
+         .
+         return $your_data; //most be in json format.
+     }
+The returned data from helper.php file must be as above json formt.
