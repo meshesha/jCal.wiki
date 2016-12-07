@@ -34,8 +34,6 @@
         }
     ]}
 ##xml and json parametrs Description:
-
-##using ajax and php
 _event index_ - number wish use to Identify each event [_1,2,3,_...].<br>
 _event name_ - the name of the event [_text_].<br>
 _event type_ - (optional)[_text_].<br>
@@ -48,5 +46,7 @@ _event end time_ - (optional) the end time of the event.same format as the start
 _event background color_ - (optional)
 _event text color_ - (optional) 
 _event url link_ - (optional)
+##using ajax and php
+
 
 ##using joomla Platform
