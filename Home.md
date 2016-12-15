@@ -48,4 +48,37 @@ Example:
         });
     });
     </script>
+##Summary
+    ...
+    <html>
+      <head>
+       <script type="text/javascript" src="js/jquery.js"></script> <!--must-->
+       <script type="text/javascript" src="js/jquery-ui.js"></script> <!--optional-->
+       <link rel="stylesheet" href="css/jquery-ui.css"> <!--optional-->
+    
+       <script type="text/javascript" src="js/jcal.js"></script> <!--must-->
+       <link rel="stylesheet" href="css/jcal.css"> <!--must-->
+    
+       ...
+     </head>
+    </body>
+       ...
+       <div class="jcal" id="my_calendar_greg_en"></div>
+       ...
+       <script type="text/javascript">
+         $(window).load( function() {
+            $('#my_calendar_greg_en').jcal({
+               cal:'gre',
+               lang: 'en',
+               url: 'events_greg_en.json',
+               dataType: 'json',
+               jQueryui: true,
+               timeFormat: '24h'
+            });
+         });
+      </script>
+      ...
+     </body>
+     </html>     
+
 for more option, go to <a href="https://github.com/meshesha/jCal/wiki/All-options">All options</a>.
