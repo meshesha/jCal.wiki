@@ -105,80 +105,80 @@ Options
  </tr>
  <tr>
   <td>calTitleBgcolor</td>
-  <td></td>
-  <td></td>
+  <td>Background color of the calendar title area. <br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard colors, for Example:<br>'red' , '#ff0000' , 'rgb(255, 0, 0)' , etc. </td>
   <td><i>'#dbecfc'</i></td>
  </tr>
  <tr>
   <td>calTitleTxtcolor</td>
-  <td></td>
-  <td></td>
+  <td>Text color of the calendar title area.<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard colors, for Example:<br>'red' , '#ff0000' , 'rgb(255, 0, 0)' , etc.</td>
   <td><i>'#545454'</i></td>
  </tr>
  <tr>
   <td>calTitleFontSize</td>
-  <td></td>
+  <td>Font size of the calendar title area.<br>(Does not affect <b>jQueryui</b> mode)</td>
   <td></td>
   <td><i>''</i></td>
  </tr>
  <tr>
   <td>weekdaysBgcolor</td>
-  <td></td>
-  <td></td>
+  <td>background color of the weekdays names.<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard colors, for Example:<br>'red' , '#ff0000' , 'rgb(255, 0, 0)' , etc.</td>
   <td><i>'#3588fc'</i></td>
  </tr>
  <tr>
   <td>weekdaysTxtcolor</td>
-  <td></td>
-  <td></td>
+  <td>Text color of the weekdays names.<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard colors, for Example:<br>'red' , '#ff0000' , 'rgb(255, 0, 0)' , etc.</td>
   <td><i>'#ffffff'</i></td>
  </tr>
  <tr>
   <td>weekdaysFontSize</td>
-  <td></td>
-  <td></td>
+  <td>Font size of the weekdays names.<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard size</td>
   <td><i>''</i></td>
  </tr>
  <tr>
   <td>daysBgcolor</td>
-  <td></td>
-  <td></td>
+  <td>background color of manth days (excluding Saturdays/Sabbath).<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard colors, for Example:<br>'red' , '#ff0000' , 'rgb(255, 0, 0)' , etc.</td>
   <td><i>'#ffffff'</i></td>
  </tr>
  <tr>
   <td>daysTxtcolor</td>
-  <td></td>
-  <td></td>
+  <td>Text color of manth days (excluding Saturdays/Sabbath).<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard colors, for Example:<br>'red' , '#ff0000' , 'rgb(255, 0, 0)' , etc.</td>
   <td><i>'#3588fc'</i></td>
  </tr>
  <tr>
   <td>daysFontSize</td>
-  <td></td>
-  <td></td>
+  <td>Font size of manth days (excluding Saturdays/Sabbath).<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard size</td>
   <td><i>''</i></td>
  </tr>
  <tr>
   <td>shabatDaysBgcolor</td>
-  <td></td>
-  <td></td>
+  <td>background color of Weekends (Saturdays/Sabbath only).<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard colors, for Example:<br>'red' , '#ff0000' , 'rgb(255, 0, 0)' , etc.</td>
   <td><i>'#e3edff'</i></td>
  </tr>
  <tr>
   <td>shabatDaysTxtcolor</td>
-  <td></td>
-  <td></td>
+  <td>Text color of Weekends (Saturdays/Sabbath only).<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard colors, for Example:<br>'red' , '#ff0000' , 'rgb(255, 0, 0)' , etc.</td>
   <td><i>'#0828fc'</i></td>
  </tr>
  <tr>
   <td>shabatDaysFontSize</td>
-  <td></td>
-  <td></td>
+  <td>Font size of Weekends (Saturdays/Sabbath only).<br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard size</td>
   <td><i>''</i></td>
  </tr>
  <tr>
   <td>blankDaysBgcolor</td>
-  <td></td>
-  <td></td>
+  <td>blank days background color <br>(Does not affect <b>jQueryui</b> mode)</td>
+  <td>''(empty) or Any CSS standard colors, for Example:<br>'red' , '#ff0000' , 'rgb(255, 0, 0)' , etc.</td>
   <td><i>'#dbdbdb'</i></td>
  </tr>
 </table>
