@@ -109,13 +109,13 @@ when you choose to use php and provide url link to php file, the plugin send 'da
          $data = $_POST["data"];
          $data_array = explode("AND",$data);
          $month = $data_array[0];
-         $year = $data_array[0];
+         $year = $data_array[1];
          .
          //yore code
          .
-         return $your_data; //most be in json format.
+         echo $your_data; //most be in json format.
      }
-The returned data from php file must be as above json formt.
+The returned (echo) data from php file must be as above json formt.
 ##using joomla Platform
 For using joomla platform , it is a same as using above php method , but you don't need to provide url.
 you need specify phpPlatfrom:'joomla'.
@@ -144,7 +144,7 @@ In joomla module, you need to add function in _modYourModuleNameHelper_ class of
             $data = $input->get('data');
             $data_array = explode("AND",$data);
             $month = $data_array[0];
-            $year = $data_array[0];
+            $year = $data_array[1];
             .
             //yore code
             .
